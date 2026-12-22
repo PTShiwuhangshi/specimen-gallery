@@ -4,11 +4,15 @@
 
   var papers = Array.isArray(window.JIJI_PAPERS) ? window.JIJI_PAPERS.slice() : [];
   var strings = window.JIJI_STRINGS || {};
+  var fields = window.JIJI_FIELDS || {};
+  var fieldCount = Object.keys(fields).length;
   var listEl = document.getElementById('paper-list');
   var countEl = document.getElementById('result-count');
   var searchEl = document.getElementById('q');
   var filtersEl = document.getElementById('field-filters');
   var resetEl = document.getElementById('reset');
+  var summaryEl = document.getElementById('filter-summary');
+  var drawerEl = filtersEl ? filtersEl.querySelector('.filter-drawer') : null;
 
   if (!listEl || !countEl || !searchEl || !filtersEl) {
     return;
@@ -89,12 +93,43 @@
     countEl.textContent = pattern.replace('{x}', String(rows.length)).replace('{y}', String(papers.length));
   }
 
-  function setField(field) {
+  function updateSummary() {
+    if (!summaryEl) {
+      return;
+    }
+    if (state.field === 'all') {
+      var label = t('fields', 'Fields');
+      summaryEl.textContent = fieldCount ? label + ' (' + fieldCount + ')' : label;
+    } else {
+      summaryEl.textContent = fields[state.field] || state.field;
+    }
+  }
+
+  function syncUrl() {
+    try {
+      var url = new URL(window.location.href);
+      if (state.field === 'all') {
+        url.searchParams.delete('field');
+      } else {
+        url.searchParams.set('field', state.field);
+      }
+      window.history.replaceState(null, '', url.toString());
+    } catch (e) {
+      /* file:// or old browsers: ignore */
+    }
+  }
+
+  function setField(field, closeDrawer) {
     state.field = field;
     var buttons = filtersEl.querySelectorAll('.filter');
     Array.prototype.forEach.call(buttons, function (btn) {
       btn.classList.toggle('active', btn.getAttribute('data-field') === field);
     });
+    updateSummary();
+    syncUrl();
+    if (closeDrawer && drawerEl) {
+      drawerEl.open = false;
+    }
   }
 
   searchEl.addEventListener('input', function () {
@@ -104,11 +139,15 @@
 
   filtersEl.addEventListener('click', function (event) {
     var target = event.target;
-    while (target && target !== filtersEl && !target.classList.contains('filter')) {
+    while (
+      target &&
+      target !== filtersEl &&
+      !(target.classList && target.classList.contains('filter'))
+    ) {
       target = target.parentNode;
     }
     if (target && target.classList && target.classList.contains('filter')) {
-      setField(target.getAttribute('data-field') || 'all');
+      setField(target.getAttribute('data-field') || 'all', true);
       render();
     }
   });
@@ -117,9 +156,20 @@
     resetEl.addEventListener('click', function () {
       searchEl.value = '';
       state.query = '';
-      setField('all');
+      setField('all', true);
       render();
     });
+  }
+
+  try {
+    var initial = new URLSearchParams(window.location.search).get('field');
+    if (initial && fields[initial]) {
+      setField(initial, false);
+    } else {
+      updateSummary();
+    }
+  } catch (e) {
+    updateSummary();
   }
 
   render();
