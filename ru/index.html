@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JIJIRxiv</title>
+<meta name="description" content="JIJIRxiv">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" hreflang="en" href="../index.html"><link rel="alternate" hreflang="zh" href="../zh/index.html"><link rel="alternate" hreflang="de" href="../de/index.html"><link rel="alternate" hreflang="ru" href="index.html"><link rel="alternate" hreflang="ja" href="../ja/index.html"><link rel="alternate" hreflang="fr" href="../fr/index.html"><link rel="alternate" hreflang="x-default" href="../index.html">
+</head>
+<body>
+<div class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="topbar-name" href="index.html">JIJIRxiv</a>
+    <nav class="lang-switch" aria-label="Язык"><a href="../index.html" hreflang="en" lang="en">English</a><a href="../zh/index.html" hreflang="zh" lang="zh">中文</a><a href="../de/index.html" hreflang="de" lang="de">Deutsch</a><a href="index.html" hreflang="ru" lang="ru" aria-current="page">Русский</a><a href="../ja/index.html" hreflang="ja" lang="ja">日本語</a><a href="../fr/index.html" hreflang="fr" lang="fr">Français</a></nav>
+  </div>
+</div>
+<header class="site-header">
+  <div class="wrap masthead">
+    <a class="brand" href="index.html"><img src="../assets/logo-wide.png" alt="JIJIRxiv"></a>
+    <nav class="mastnav">
+      <a href="index.html" aria-current="page">Главная</a>
+      <a href="about.html">Идентификаторы</a>
+      <a href="../data/papers.json">Данные</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="wrap hero">
+  <div class="hero-word">
+    <h1><span class="jiji">JIJI</span><span class="rxiv">Rxiv</span></h1>
+    <div class="hero-rule"></div>
+  </div>
+  <div class="hero-seal">
+    <img src="../assets/logo-badge.png" alt="JIJIRxiv">
+  </div>
+</section>
+<section class="wrap registry" id="registry">
+  <div class="section-head"><h2>Реестр</h2></div>
+  <div class="registry-query">
+    <div class="field-group">
+      <label for="q">Поиск</label>
+      <input id="q" type="search" placeholder="Идентификатор, название, автор, ключевое слово или аннотация" autocomplete="off">
+    </div>
+    <div class="query-actions">
+      <button type="button" class="btn" id="reset">Сбросить</button>
+    </div>
+  </div>
+  <div class="filters" id="field-filters"><button type="button" class="filter active" data-field="all">Все<span class="n">1</span></button><button type="button" class="filter" data-field="01">Теоретическая химия<span class="n">1</span></button><button type="button" class="filter zero" data-field="02">Теоретическая физика<span class="n">0</span></button><button type="button" class="filter zero" data-field="03">Теоретическая информатика<span class="n">0</span></button><button type="button" class="filter zero" data-field="04">Искусственный интеллект<span class="n">0</span></button><button type="button" class="filter zero" data-field="05">Биология<span class="n">0</span></button><button type="button" class="filter zero" data-field="06">Органическая химия<span class="n">0</span></button><button type="button" class="filter zero" data-field="07">Неорганическая химия<span class="n">0</span></button><button type="button" class="filter zero" data-field="08">Разное<span class="n">0</span></button><button type="button" class="filter zero" data-field="09">Комментарий<span class="n">0</span></button><button type="button" class="filter zero" data-field="10">Междисциплинарное<span class="n">0</span></button><button type="button" class="filter zero" data-field="11">Математика<span class="n">0</span></button><button type="button" class="filter zero" data-field="12">Прикладная математика<span class="n">0</span></button><button type="button" class="filter zero" data-field="13">Статистика<span class="n">0</span></button><button type="button" class="filter zero" data-field="14">Теория вероятностей<span class="n">0</span></button><button type="button" class="filter zero" data-field="15">Физика конденсированного состояния<span class="n">0</span></button><button type="button" class="filter zero" data-field="16">Квантовая физика<span class="n">0</span></button><button type="button" class="filter zero" data-field="17">Физика элементарных частиц<span class="n">0</span></button><button type="button" class="filter zero" data-field="18">Ядерная физика<span class="n">0</span></button><button type="button" class="filter zero" data-field="19">Астрофизика<span class="n">0</span></button><button type="button" class="filter zero" data-field="20">Оптика<span class="n">0</span></button><button type="button" class="filter zero" data-field="21">Термодинамика и статистическая физика<span class="n">0</span></button><button type="button" class="filter zero" data-field="22">Аналитическая химия<span class="n">0</span></button><button type="button" class="filter zero" data-field="23">Физическая химия<span class="n">0</span></button><button type="button" class="filter zero" data-field="24">Химия полимеров<span class="n">0</span></button><button type="button" class="filter zero" data-field="25">Химическая биология<span class="n">0</span></button><button type="button" class="filter zero" data-field="26">Вычислительная химия<span class="n">0</span></button><button type="button" class="filter zero" data-field="27">Катализ<span class="n">0</span></button><button type="button" class="filter zero" data-field="28">Клеточная биология<span class="n">0</span></button><button type="button" class="filter zero" data-field="29">Молекулярная биология<span class="n">0</span></button><button type="button" class="filter zero" data-field="30">Генетика<span class="n">0</span></button><button type="button" class="filter zero" data-field="31">Нейронаука<span class="n">0</span></button><button type="button" class="filter zero" data-field="32">Экология<span class="n">0</span></button><button type="button" class="filter zero" data-field="33">Биоинформатика<span class="n">0</span></button><button type="button" class="filter zero" data-field="34">Программная инженерия<span class="n">0</span></button><button type="button" class="filter zero" data-field="35">Компьютерные системы<span class="n">0</span></button><button type="button" class="filter zero" data-field="36">Компьютерные сети<span class="n">0</span></button><button type="button" class="filter zero" data-field="37">Базы данных<span class="n">0</span></button><button type="button" class="filter zero" data-field="38">Информационная безопасность<span class="n">0</span></button><button type="button" class="filter zero" data-field="39">Компьютерная графика<span class="n">0</span></button><button type="button" class="filter zero" data-field="40">Человеко-компьютерное взаимодействие<span class="n">0</span></button><button type="button" class="filter zero" data-field="41">Автоматизация<span class="n">0</span></button><button type="button" class="filter zero" data-field="42">Теория управления<span class="n">0</span></button><button type="button" class="filter zero" data-field="43">Робототехника<span class="n">0</span></button><button type="button" class="filter zero" data-field="44">Распознавание образов<span class="n">0</span></button><button type="button" class="filter zero" data-field="45">Экономика<span class="n">0</span></button><button type="button" class="filter zero" data-field="46">Социология<span class="n">0</span></button><button type="button" class="filter zero" data-field="47">Психология<span class="n">0</span></button><button type="button" class="filter zero" data-field="48">Юриспруденция<span class="n">0</span></button><button type="button" class="filter zero" data-field="49">Менеджмент<span class="n">0</span></button><button type="button" class="filter zero" data-field="50">Педагогика<span class="n">0</span></button></div>
+  <p class="result-count" id="result-count">Показано 1 из 1</p>
+  <div class="paper-list" id="paper-list"><article class="paper-row"><div class="paper-id">jiji01016<small>01 · Теоретическая химия</small></div><div class="paper-body"><h3 class="paper-title"><a href="papers/jiji01016.html">A Genuine Conical Intersection in the Bending Coordinate of Ozone</a></h3><p class="paper-byline">PeiFeng He</p><div class="paper-meta"><span>2026-12-23</span><span>Исследовательская работа</span><span>v1</span></div></div><div class="paper-actions"><a class="btn btn-red btn-sm" href="papers/jiji01016.html">Просмотр</a><a class="btn btn-sm" href="../library/jiji01016/jiji01016.pdf" download>Скачать PDF</a></div></article></div>
+</section>
+</main>
+<script>window.JIJI_PAPERS = [{"id":"jiji01016","title":"A Genuine Conical Intersection in the Bending Coordinate of Ozone","authors":["PeiFeng He"],"field_code":"01","field_name":"Теоретическая химия","type":"Исследовательская работа","date":"2026-12-23","version":"v1","keywords":[],"abstract":"We show that the biradical character of ozone is bounded by a genuine conical intersection in its bending coordinate, and that the configuration-interaction weight conventionally used to quantify that character measures the gauge of the active space rather than the molecule: for two wave functions whose natural-orbital occupation numbers differ by at most 0.015, the closed-shell weight is 0.988 in 6-31G* and 0.077 in cc-pVDZ, and along a bend scan it jumps by 0.84 between adjacent angles. Replacing it by gauge-invariant descriptors built on the occupation numbers ties this character to the geometry, the bond length setting the total number of unpaired electrons and the bond angle their partition. On the rigid slice X 1A1 and 1 1A2 cross genuinely at 84.20 ± 0.05◦, an accidental conical intersection of different symmetry whose coupling coordinate is out-of-plane; the vertex lies 2.67 eV above the ground-state minimum and 1.6 eV above the dissociation limit. Bending on the relaxed surface removes the crossing. We conclude that ozone at ordinary temperature is a closed- shell molecule, that biradical character is a label on the geometry rather than a property of the molecule, that ⟨Nu⟩ changes by only 0.009 between 0 and 2000 K, and that mass- independent isotope fractionation can originate only in the rate coefficients of the formation step; 1 1A2 lies at 2.02 eV and, together with1B1, carries the Chappuis band.","page":"papers/jiji01016.html","pdf":"../library/jiji01016/jiji01016.pdf"}]; window.JIJI_FIELDS = {"01":"Теоретическая химия","02":"Теоретическая физика","03":"Теоретическая информатика","04":"Искусственный интеллект","05":"Биология","06":"Органическая химия","07":"Неорганическая химия","08":"Разное","09":"Комментарий","10":"Междисциплинарное","11":"Математика","12":"Прикладная математика","13":"Статистика","14":"Теория вероятностей","15":"Физика конденсированного состояния","16":"Квантовая физика","17":"Физика элементарных частиц","18":"Ядерная физика","19":"Астрофизика","20":"Оптика","21":"Термодинамика и статистическая физика","22":"Аналитическая химия","23":"Физическая химия","24":"Химия полимеров","25":"Химическая биология","26":"Вычислительная химия","27":"Катализ","28":"Клеточная биология","29":"Молекулярная биология","30":"Генетика","31":"Нейронаука","32":"Экология","33":"Биоинформатика","34":"Программная инженерия","35":"Компьютерные системы","36":"Компьютерные сети","37":"Базы данных","38":"Информационная безопасность","39":"Компьютерная графика","40":"Человеко-компьютерное взаимодействие","41":"Автоматизация","42":"Теория управления","43":"Робототехника","44":"Распознавание образов","45":"Экономика","46":"Социология","47":"Психология","48":"Юриспруденция","49":"Менеджмент","50":"Педагогика"}; window.JIJI_STRINGS = {"showing":"Показано {x} из {y}","empty":"Записей нет.","no_match":"Подходящих записей нет.","preview":"Просмотр","download":"Скачать PDF","author_sep":", "};</script>
+<script src="../assets/app.js"></script>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <a class="footer-brand" href="index.html"><img src="../assets/logo-wide-white.png" alt="JIJIRxiv"></a>
+    <nav class="footer-nav">
+      <a href="about.html">Идентификаторы</a>
+      <a href="../data/papers.json">Данные каталога (JSON)</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

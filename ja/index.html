@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JIJIRxiv</title>
+<meta name="description" content="JIJIRxiv">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" hreflang="en" href="../index.html"><link rel="alternate" hreflang="zh" href="../zh/index.html"><link rel="alternate" hreflang="de" href="../de/index.html"><link rel="alternate" hreflang="ru" href="../ru/index.html"><link rel="alternate" hreflang="ja" href="index.html"><link rel="alternate" hreflang="fr" href="../fr/index.html"><link rel="alternate" hreflang="x-default" href="../index.html">
+</head>
+<body>
+<div class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="topbar-name" href="index.html">JIJIRxiv</a>
+    <nav class="lang-switch" aria-label="言語"><a href="../index.html" hreflang="en" lang="en">English</a><a href="../zh/index.html" hreflang="zh" lang="zh">中文</a><a href="../de/index.html" hreflang="de" lang="de">Deutsch</a><a href="../ru/index.html" hreflang="ru" lang="ru">Русский</a><a href="index.html" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="../fr/index.html" hreflang="fr" lang="fr">Français</a></nav>
+  </div>
+</div>
+<header class="site-header">
+  <div class="wrap masthead">
+    <a class="brand" href="index.html"><img src="../assets/logo-wide.png" alt="JIJIRxiv"></a>
+    <nav class="mastnav">
+      <a href="index.html" aria-current="page">ホーム</a>
+      <a href="about.html">識別子</a>
+      <a href="../data/papers.json">データ</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="wrap hero">
+  <div class="hero-word">
+    <h1><span class="jiji">JIJI</span><span class="rxiv">Rxiv</span></h1>
+    <div class="hero-rule"></div>
+  </div>
+  <div class="hero-seal">
+    <img src="../assets/logo-badge.png" alt="JIJIRxiv">
+  </div>
+</section>
+<section class="wrap registry" id="registry">
+  <div class="section-head"><h2>登録簿</h2></div>
+  <div class="registry-query">
+    <div class="field-group">
+      <label for="q">検索</label>
+      <input id="q" type="search" placeholder="識別子、タイトル、著者、キーワード、要旨" autocomplete="off">
+    </div>
+    <div class="query-actions">
+      <button type="button" class="btn" id="reset">クリア</button>
+    </div>
+  </div>
+  <div class="filters" id="field-filters"><button type="button" class="filter active" data-field="all">すべて<span class="n">1</span></button><button type="button" class="filter" data-field="01">理論化学<span class="n">1</span></button><button type="button" class="filter zero" data-field="02">理論物理学<span class="n">0</span></button><button type="button" class="filter zero" data-field="03">理論計算機科学<span class="n">0</span></button><button type="button" class="filter zero" data-field="04">人工知能<span class="n">0</span></button><button type="button" class="filter zero" data-field="05">生物学<span class="n">0</span></button><button type="button" class="filter zero" data-field="06">有機化学<span class="n">0</span></button><button type="button" class="filter zero" data-field="07">無機化学<span class="n">0</span></button><button type="button" class="filter zero" data-field="08">雑談<span class="n">0</span></button><button type="button" class="filter zero" data-field="09">コメント<span class="n">0</span></button><button type="button" class="filter zero" data-field="10">学際<span class="n">0</span></button><button type="button" class="filter zero" data-field="11">数学<span class="n">0</span></button><button type="button" class="filter zero" data-field="12">応用数学<span class="n">0</span></button><button type="button" class="filter zero" data-field="13">統計学<span class="n">0</span></button><button type="button" class="filter zero" data-field="14">確率論<span class="n">0</span></button><button type="button" class="filter zero" data-field="15">物性物理学<span class="n">0</span></button><button type="button" class="filter zero" data-field="16">量子物理学<span class="n">0</span></button><button type="button" class="filter zero" data-field="17">素粒子物理学<span class="n">0</span></button><button type="button" class="filter zero" data-field="18">原子核物理学<span class="n">0</span></button><button type="button" class="filter zero" data-field="19">天体物理学<span class="n">0</span></button><button type="button" class="filter zero" data-field="20">光学<span class="n">0</span></button><button type="button" class="filter zero" data-field="21">熱力学・統計物理学<span class="n">0</span></button><button type="button" class="filter zero" data-field="22">分析化学<span class="n">0</span></button><button type="button" class="filter zero" data-field="23">物理化学<span class="n">0</span></button><button type="button" class="filter zero" data-field="24">高分子化学<span class="n">0</span></button><button type="button" class="filter zero" data-field="25">化学生物学<span class="n">0</span></button><button type="button" class="filter zero" data-field="26">計算化学<span class="n">0</span></button><button type="button" class="filter zero" data-field="27">触媒化学<span class="n">0</span></button><button type="button" class="filter zero" data-field="28">細胞生物学<span class="n">0</span></button><button type="button" class="filter zero" data-field="29">分子生物学<span class="n">0</span></button><button type="button" class="filter zero" data-field="30">遺伝学<span class="n">0</span></button><button type="button" class="filter zero" data-field="31">神経科学<span class="n">0</span></button><button type="button" class="filter zero" data-field="32">生態学<span class="n">0</span></button><button type="button" class="filter zero" data-field="33">バイオインフォマティクス<span class="n">0</span></button><button type="button" class="filter zero" data-field="34">ソフトウェア工学<span class="n">0</span></button><button type="button" class="filter zero" data-field="35">コンピュータシステム<span class="n">0</span></button><button type="button" class="filter zero" data-field="36">コンピュータネットワーク<span class="n">0</span></button><button type="button" class="filter zero" data-field="37">データベース<span class="n">0</span></button><button type="button" class="filter zero" data-field="38">情報セキュリティ<span class="n">0</span></button><button type="button" class="filter zero" data-field="39">コンピュータグラフィックス<span class="n">0</span></button><button type="button" class="filter zero" data-field="40">ヒューマンコンピュータインタラクション<span class="n">0</span></button><button type="button" class="filter zero" data-field="41">自動化<span class="n">0</span></button><button type="button" class="filter zero" data-field="42">制御理論<span class="n">0</span></button><button type="button" class="filter zero" data-field="43">ロボティクス<span class="n">0</span></button><button type="button" class="filter zero" data-field="44">パターン認識<span class="n">0</span></button><button type="button" class="filter zero" data-field="45">経済学<span class="n">0</span></button><button type="button" class="filter zero" data-field="46">社会学<span class="n">0</span></button><button type="button" class="filter zero" data-field="47">心理学<span class="n">0</span></button><button type="button" class="filter zero" data-field="48">法学<span class="n">0</span></button><button type="button" class="filter zero" data-field="49">経営学<span class="n">0</span></button><button type="button" class="filter zero" data-field="50">教育学<span class="n">0</span></button></div>
+  <p class="result-count" id="result-count">1 / 1 件を表示</p>
+  <div class="paper-list" id="paper-list"><article class="paper-row"><div class="paper-id">jiji01016<small>01 · 理論化学</small></div><div class="paper-body"><h3 class="paper-title"><a href="papers/jiji01016.html">A Genuine Conical Intersection in the Bending Coordinate of Ozone</a></h3><p class="paper-byline">PeiFeng He</p><div class="paper-meta"><span>2026-12-23</span><span>研究論文</span><span>v1</span></div></div><div class="paper-actions"><a class="btn btn-red btn-sm" href="papers/jiji01016.html">プレビュー</a><a class="btn btn-sm" href="../library/jiji01016/jiji01016.pdf" download>PDF をダウンロード</a></div></article></div>
+</section>
+</main>
+<script>window.JIJI_PAPERS = [{"id":"jiji01016","title":"A Genuine Conical Intersection in the Bending Coordinate of Ozone","authors":["PeiFeng He"],"field_code":"01","field_name":"理論化学","type":"研究論文","date":"2026-12-23","version":"v1","keywords":[],"abstract":"We show that the biradical character of ozone is bounded by a genuine conical intersection in its bending coordinate, and that the configuration-interaction weight conventionally used to quantify that character measures the gauge of the active space rather than the molecule: for two wave functions whose natural-orbital occupation numbers differ by at most 0.015, the closed-shell weight is 0.988 in 6-31G* and 0.077 in cc-pVDZ, and along a bend scan it jumps by 0.84 between adjacent angles. Replacing it by gauge-invariant descriptors built on the occupation numbers ties this character to the geometry, the bond length setting the total number of unpaired electrons and the bond angle their partition. On the rigid slice X 1A1 and 1 1A2 cross genuinely at 84.20 ± 0.05◦, an accidental conical intersection of different symmetry whose coupling coordinate is out-of-plane; the vertex lies 2.67 eV above the ground-state minimum and 1.6 eV above the dissociation limit. Bending on the relaxed surface removes the crossing. We conclude that ozone at ordinary temperature is a closed- shell molecule, that biradical character is a label on the geometry rather than a property of the molecule, that ⟨Nu⟩ changes by only 0.009 between 0 and 2000 K, and that mass- independent isotope fractionation can originate only in the rate coefficients of the formation step; 1 1A2 lies at 2.02 eV and, together with1B1, carries the Chappuis band.","page":"papers/jiji01016.html","pdf":"../library/jiji01016/jiji01016.pdf"}]; window.JIJI_FIELDS = {"01":"理論化学","02":"理論物理学","03":"理論計算機科学","04":"人工知能","05":"生物学","06":"有機化学","07":"無機化学","08":"雑談","09":"コメント","10":"学際","11":"数学","12":"応用数学","13":"統計学","14":"確率論","15":"物性物理学","16":"量子物理学","17":"素粒子物理学","18":"原子核物理学","19":"天体物理学","20":"光学","21":"熱力学・統計物理学","22":"分析化学","23":"物理化学","24":"高分子化学","25":"化学生物学","26":"計算化学","27":"触媒化学","28":"細胞生物学","29":"分子生物学","30":"遺伝学","31":"神経科学","32":"生態学","33":"バイオインフォマティクス","34":"ソフトウェア工学","35":"コンピュータシステム","36":"コンピュータネットワーク","37":"データベース","38":"情報セキュリティ","39":"コンピュータグラフィックス","40":"ヒューマンコンピュータインタラクション","41":"自動化","42":"制御理論","43":"ロボティクス","44":"パターン認識","45":"経済学","46":"社会学","47":"心理学","48":"法学","49":"経営学","50":"教育学"}; window.JIJI_STRINGS = {"showing":"{x} / {y} 件を表示","empty":"項目はありません。","no_match":"一致する項目はありません。","preview":"プレビュー","download":"PDF をダウンロード","author_sep":"、"};</script>
+<script src="../assets/app.js"></script>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <a class="footer-brand" href="index.html"><img src="../assets/logo-wide-white.png" alt="JIJIRxiv"></a>
+    <nav class="footer-nav">
+      <a href="about.html">識別子</a>
+      <a href="../data/papers.json">カタログデータ (JSON)</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

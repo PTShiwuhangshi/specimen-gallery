@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>编号规则 · JIJIRxiv</title>
+<meta name="description" content="JIJIRxiv">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" hreflang="en" href="../about.html"><link rel="alternate" hreflang="zh" href="about.html"><link rel="alternate" hreflang="de" href="../de/about.html"><link rel="alternate" hreflang="ru" href="../ru/about.html"><link rel="alternate" hreflang="ja" href="../ja/about.html"><link rel="alternate" hreflang="fr" href="../fr/about.html"><link rel="alternate" hreflang="x-default" href="../about.html">
+</head>
+<body>
+<div class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="topbar-name" href="index.html">JIJIRxiv</a>
+    <nav class="lang-switch" aria-label="语言"><a href="../about.html" hreflang="en" lang="en">English</a><a href="about.html" hreflang="zh" lang="zh" aria-current="page">中文</a><a href="../de/about.html" hreflang="de" lang="de">Deutsch</a><a href="../ru/about.html" hreflang="ru" lang="ru">Русский</a><a href="../ja/about.html" hreflang="ja" lang="ja">日本語</a><a href="../fr/about.html" hreflang="fr" lang="fr">Français</a></nav>
+  </div>
+</div>
+<header class="site-header">
+  <div class="wrap masthead">
+    <a class="brand" href="index.html"><img src="../assets/logo-wide.png" alt="JIJIRxiv"></a>
+    <nav class="mastnav">
+      <a href="index.html">首页</a>
+      <a href="about.html" aria-current="page">编号规则</a>
+      <a href="../data/papers.json">数据</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap prose">
+  <h1>编号规则</h1>
+  <p class="lead">JIJIRxiv 编号由九位字符组成。</p>
+
+  <h2>结构</h2>
+  <div class="code-block">jiji + FF + SS + C</div>
+  <table class="rule-table">
+    <thead><tr><th>片段</th><th>位数</th><th>含义</th></tr></thead>
+    <tbody>
+      <tr><td><code>jiji</code></td><td>4</td><td>固定前缀</td></tr>
+      <tr><td><code>FF</code></td><td>2</td><td>领域号</td></tr>
+      <tr><td><code>SS</code></td><td>2</td><td>领域内顺序号，01–99</td></tr>
+      <tr><td><code>C</code></td><td>1</td><td>校验位，0–9</td></tr>
+    </tbody>
+  </table>
+
+  <h2>领域号</h2>
+  <table class="rule-table">
+    <thead><tr><th>领域号</th><th>领域</th></tr></thead>
+    <tbody><tr><td>01</td><td>理论化学</td></tr><tr><td>02</td><td>理论物理</td></tr><tr><td>03</td><td>理论计算机科学</td></tr><tr><td>04</td><td>人工智能</td></tr><tr><td>05</td><td>生物学</td></tr><tr><td>06</td><td>有机化学</td></tr><tr><td>07</td><td>无机化学</td></tr><tr><td>08</td><td>杂谈</td></tr><tr><td>09</td><td>评论</td></tr><tr><td>10</td><td>跨学科内容</td></tr><tr><td>11</td><td>数学</td></tr><tr><td>12</td><td>应用数学</td></tr><tr><td>13</td><td>统计学</td></tr><tr><td>14</td><td>概率论</td></tr><tr><td>15</td><td>凝聚态物理</td></tr><tr><td>16</td><td>量子物理</td></tr><tr><td>17</td><td>粒子物理</td></tr><tr><td>18</td><td>核物理</td></tr><tr><td>19</td><td>天体物理</td></tr><tr><td>20</td><td>光学</td></tr><tr><td>21</td><td>热力学与统计物理</td></tr><tr><td>22</td><td>分析化学</td></tr><tr><td>23</td><td>物理化学</td></tr><tr><td>24</td><td>高分子化学</td></tr><tr><td>25</td><td>化学生物学</td></tr><tr><td>26</td><td>计算化学</td></tr><tr><td>27</td><td>催化化学</td></tr><tr><td>28</td><td>细胞生物学</td></tr><tr><td>29</td><td>分子生物学</td></tr><tr><td>30</td><td>遗传学</td></tr><tr><td>31</td><td>神经科学</td></tr><tr><td>32</td><td>生态学</td></tr><tr><td>33</td><td>生物信息学</td></tr><tr><td>34</td><td>软件工程</td></tr><tr><td>35</td><td>计算机系统</td></tr><tr><td>36</td><td>计算机网络</td></tr><tr><td>37</td><td>数据库</td></tr><tr><td>38</td><td>信息安全</td></tr><tr><td>39</td><td>计算机图形学</td></tr><tr><td>40</td><td>人机交互</td></tr><tr><td>41</td><td>自动化</td></tr><tr><td>42</td><td>控制理论</td></tr><tr><td>43</td><td>机器人学</td></tr><tr><td>44</td><td>模式识别</td></tr><tr><td>45</td><td>经济学</td></tr><tr><td>46</td><td>社会学</td></tr><tr><td>47</td><td>心理学</td></tr><tr><td>48</td><td>法学</td></tr><tr><td>49</td><td>管理学</td></tr><tr><td>50</td><td>教育学</td></tr></tbody>
+  </table>
+
+  <h2>校验位</h2>
+  <p>取领域号与顺序号共四位数字，按权重 1, 3, 1, 3 加权求和，对 10 取余。</p>
+  <div class="code-block">示例：领域 04，序号 01 → 0×1 + 4×3 + 0×1 + 1×3 = 15 → 校验位 5 → jiji04015</div>
+  <p>编号发布后固定不变。</p>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <a class="footer-brand" href="index.html"><img src="../assets/logo-wide-white.png" alt="JIJIRxiv"></a>
+    <nav class="footer-nav">
+      <a href="about.html">编号规则</a>
+      <a href="../data/papers.json">目录数据 (JSON)</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

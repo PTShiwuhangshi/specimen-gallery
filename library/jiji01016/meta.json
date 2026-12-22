@@ -1,0 +1,23 @@
+{
+  "id": "jiji01016",
+  "field_code": "01",
+  "field_name": "理论化学",
+  "seq": 1,
+  "title": "A Genuine Conical Intersection in the Bending Coordinate of Ozone",
+  "authors": [
+    "PeiFeng He"
+  ],
+  "affiliations": [
+    "MatrixComput Lab"
+  ],
+  "abstract": "We show that the biradical character of ozone is bounded by a genuine conical intersection in its bending coordinate, and that the configuration-interaction weight conventionally used to quantify that character measures the gauge of the active space rather than the molecule: for two wave functions whose natural-orbital occupation numbers differ by at most 0.015, the closed-shell weight is 0.988 in 6-31G* and 0.077 in cc-pVDZ, and along a bend scan it jumps by 0.84 between adjacent angles. Replacing it by gauge-invariant descriptors built on the occupation numbers ties this character to the geometry, the bond length setting the total number of unpaired electrons and the bond angle their partition. On the rigid slice X 1A1 and 1 1A2 cross genuinely at 84.20 ± 0.05◦, an accidental conical intersection of different symmetry whose coupling coordinate is out-of-plane; the vertex lies 2.67 eV above the ground-state minimum and 1.6 eV above the dissociation limit. Bending on the relaxed surface removes the crossing. We conclude that ozone at ordinary temperature is a closed- shell molecule, that biradical character is a label on the geometry rather than a property of the molecule, that ⟨Nu⟩ changes by only 0.009 between 0 and 2000 K, and that mass- independent isotope fractionation can originate only in the rate coefficients of the formation step; 1 1A2 lies at 2.02 eV and, together with1B1, carries the Chappuis band.",
+  "keywords": [],
+  "type": "研究论文",
+  "date": "2026-12-23",
+  "version": "v1",
+  "reviewer": "YuyukoHow",
+  "notes": "",
+  "pdf": "jiji01016.pdf",
+  "created_at": "2026-12-23T07:35:31+08:00",
+  "updated_at": "2026-12-23T07:36:48+08:00"
+}

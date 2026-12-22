@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Идентификаторы · JIJIRxiv</title>
+<meta name="description" content="JIJIRxiv">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" hreflang="en" href="../about.html"><link rel="alternate" hreflang="zh" href="../zh/about.html"><link rel="alternate" hreflang="de" href="../de/about.html"><link rel="alternate" hreflang="ru" href="about.html"><link rel="alternate" hreflang="ja" href="../ja/about.html"><link rel="alternate" hreflang="fr" href="../fr/about.html"><link rel="alternate" hreflang="x-default" href="../about.html">
+</head>
+<body>
+<div class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="topbar-name" href="index.html">JIJIRxiv</a>
+    <nav class="lang-switch" aria-label="Язык"><a href="../about.html" hreflang="en" lang="en">English</a><a href="../zh/about.html" hreflang="zh" lang="zh">中文</a><a href="../de/about.html" hreflang="de" lang="de">Deutsch</a><a href="about.html" hreflang="ru" lang="ru" aria-current="page">Русский</a><a href="../ja/about.html" hreflang="ja" lang="ja">日本語</a><a href="../fr/about.html" hreflang="fr" lang="fr">Français</a></nav>
+  </div>
+</div>
+<header class="site-header">
+  <div class="wrap masthead">
+    <a class="brand" href="index.html"><img src="../assets/logo-wide.png" alt="JIJIRxiv"></a>
+    <nav class="mastnav">
+      <a href="index.html">Главная</a>
+      <a href="about.html" aria-current="page">Идентификаторы</a>
+      <a href="../data/papers.json">Данные</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap prose">
+  <h1>Идентификаторы</h1>
+  <p class="lead">Идентификаторы JIJIRxiv состоят из девяти знаков.</p>
+
+  <h2>Структура</h2>
+  <div class="code-block">jiji + FF + SS + C</div>
+  <table class="rule-table">
+    <thead><tr><th>Сегмент</th><th>Длина</th><th>Значение</th></tr></thead>
+    <tbody>
+      <tr><td><code>jiji</code></td><td>4</td><td>Фиксированный префикс</td></tr>
+      <tr><td><code>FF</code></td><td>2</td><td>Код области</td></tr>
+      <tr><td><code>SS</code></td><td>2</td><td>Порядковый номер, 01–99</td></tr>
+      <tr><td><code>C</code></td><td>1</td><td>Контрольная цифра, 0–9</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Коды областей</h2>
+  <table class="rule-table">
+    <thead><tr><th>Код</th><th>Область</th></tr></thead>
+    <tbody><tr><td>01</td><td>Теоретическая химия</td></tr><tr><td>02</td><td>Теоретическая физика</td></tr><tr><td>03</td><td>Теоретическая информатика</td></tr><tr><td>04</td><td>Искусственный интеллект</td></tr><tr><td>05</td><td>Биология</td></tr><tr><td>06</td><td>Органическая химия</td></tr><tr><td>07</td><td>Неорганическая химия</td></tr><tr><td>08</td><td>Разное</td></tr><tr><td>09</td><td>Комментарий</td></tr><tr><td>10</td><td>Междисциплинарное</td></tr><tr><td>11</td><td>Математика</td></tr><tr><td>12</td><td>Прикладная математика</td></tr><tr><td>13</td><td>Статистика</td></tr><tr><td>14</td><td>Теория вероятностей</td></tr><tr><td>15</td><td>Физика конденсированного состояния</td></tr><tr><td>16</td><td>Квантовая физика</td></tr><tr><td>17</td><td>Физика элементарных частиц</td></tr><tr><td>18</td><td>Ядерная физика</td></tr><tr><td>19</td><td>Астрофизика</td></tr><tr><td>20</td><td>Оптика</td></tr><tr><td>21</td><td>Термодинамика и статистическая физика</td></tr><tr><td>22</td><td>Аналитическая химия</td></tr><tr><td>23</td><td>Физическая химия</td></tr><tr><td>24</td><td>Химия полимеров</td></tr><tr><td>25</td><td>Химическая биология</td></tr><tr><td>26</td><td>Вычислительная химия</td></tr><tr><td>27</td><td>Катализ</td></tr><tr><td>28</td><td>Клеточная биология</td></tr><tr><td>29</td><td>Молекулярная биология</td></tr><tr><td>30</td><td>Генетика</td></tr><tr><td>31</td><td>Нейронаука</td></tr><tr><td>32</td><td>Экология</td></tr><tr><td>33</td><td>Биоинформатика</td></tr><tr><td>34</td><td>Программная инженерия</td></tr><tr><td>35</td><td>Компьютерные системы</td></tr><tr><td>36</td><td>Компьютерные сети</td></tr><tr><td>37</td><td>Базы данных</td></tr><tr><td>38</td><td>Информационная безопасность</td></tr><tr><td>39</td><td>Компьютерная графика</td></tr><tr><td>40</td><td>Человеко-компьютерное взаимодействие</td></tr><tr><td>41</td><td>Автоматизация</td></tr><tr><td>42</td><td>Теория управления</td></tr><tr><td>43</td><td>Робототехника</td></tr><tr><td>44</td><td>Распознавание образов</td></tr><tr><td>45</td><td>Экономика</td></tr><tr><td>46</td><td>Социология</td></tr><tr><td>47</td><td>Психология</td></tr><tr><td>48</td><td>Юриспруденция</td></tr><tr><td>49</td><td>Менеджмент</td></tr><tr><td>50</td><td>Педагогика</td></tr></tbody>
+  </table>
+
+  <h2>Контрольная цифра</h2>
+  <p>Четыре цифры кода области и порядкового номера умножаются на веса 1, 3, 1, 3, суммируются и берутся по модулю 10.</p>
+  <div class="code-block">Пример: область 04, номер 01 → 0×1 + 4×3 + 0×1 + 1×3 = 15 → контрольная цифра 5 → jiji04015</div>
+  <p>Идентификаторы не меняются после публикации.</p>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <a class="footer-brand" href="index.html"><img src="../assets/logo-wide-white.png" alt="JIJIRxiv"></a>
+    <nav class="footer-nav">
+      <a href="about.html">Идентификаторы</a>
+      <a href="../data/papers.json">Данные каталога (JSON)</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
