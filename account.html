@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Account · JIJIRxiv</title>
+<meta name="description" content="JIJIRxiv account and submission">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="topbar-name" href="index.html">JIJIRxiv</a>
+  </div>
+</div>
+<header class="site-header">
+  <div class="wrap masthead">
+    <a class="brand" href="index.html"><img src="assets/logo-wide.png" alt="JIJIRxiv"></a>
+    <nav class="mastnav">
+      <a href="index.html">Home</a>
+      <a href="about.html">Identifiers</a>
+      <a href="fields.html">Fields</a>
+      <a href="account.html" aria-current="page">Account</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap account-page">
+  <div class="account-head">
+    <h1>Account</h1>
+    <p id="account-status" class="muted">Loading…</p>
+  </div>
+
+  <section id="login-section" class="account-panel" hidden>
+    <h2>Sign in</h2>
+    <p>Use your GitHub account to sign in or create an account.</p>
+    <a class="btn btn-red" href="https://api.jijirxiv.bond/auth/github">Sign in with GitHub</a>
+  </section>
+
+  <section id="user-section" class="account-panel" hidden>
+    <div class="account-user">
+      <img id="user-avatar" alt="" width="48" height="48" hidden>
+      <div>
+        <strong id="user-name"></strong><br>
+        <span id="user-login" class="muted"></span>
+      </div>
+      <button type="button" class="btn btn-sm" id="logout-button">Sign out</button>
+    </div>
+  </section>
+
+  <section id="upload-section" class="account-panel" hidden>
+    <h2>Submit a paper</h2>
+    <form id="upload-form">
+      <div class="account-grid">
+        <label for="paper-title">Title
+          <input id="paper-title" name="title" required>
+        </label>
+        <label for="paper-authors">Authors
+          <input id="paper-authors" name="authors" placeholder="semicolon separated" required>
+        </label>
+        <label for="paper-affiliations">Affiliations
+          <input id="paper-affiliations" name="affiliations" placeholder="semicolon separated">
+        </label>
+        <label for="paper-keywords">Keywords
+          <input id="paper-keywords" name="keywords" placeholder="comma separated">
+        </label>
+        <div class="account-row">
+          <label for="paper-field">Field
+            <select id="paper-field" name="field_code" required></select>
+          </label>
+          <label for="paper-type">Type
+            <select id="paper-type" name="type" required></select>
+          </label>
+        </div>
+        <label for="paper-abstract">Abstract
+          <textarea id="paper-abstract" name="abstract" rows="7"></textarea>
+        </label>
+        <label for="paper-pdf">PDF
+          <input type="file" id="paper-pdf" name="pdf" accept="application/pdf" required>
+        </label>
+      </div>
+      <div class="account-actions">
+        <button type="submit" class="btn btn-red" id="submit-button">Submit for review</button>
+        <span id="form-status" class="muted"></span>
+      </div>
+    </form>
+  </section>
+
+  <section id="submissions-section" class="account-panel" hidden>
+    <h2>My submissions</h2>
+    <div id="submission-list"></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <a class="footer-brand" href="index.html"><img src="assets/logo-wide-white.png" alt="JIJIRxiv"></a>
+    <nav class="footer-nav">
+      <a href="about.html">Identifiers</a>
+      <a href="fields.html">Fields</a>
+      <a href="account.html">Account</a>
+    </nav>
+  </div>
+</footer>
+<script src="assets/account.js"></script>
+</body>
+</html>
