@@ -75,7 +75,7 @@
           '<a class="btn btn-red btn-sm" href="' + esc(p.page) + '">' +
             esc(t('preview', 'Preview')) + '</a>' +
           '<a class="btn btn-sm" href="' + esc(p.pdf) + '" download>' +
-            esc(t('download', 'Download PDF')) + '</a>' +
+            esc(p.format && p.format !== 'pdf' ? '↓ '+p.format.toUpperCase() : t('download', 'Download PDF')) + '</a>' +
         '</div>' +
       '</article>'
     );

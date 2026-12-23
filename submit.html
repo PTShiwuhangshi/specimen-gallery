@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Submit a manuscript · JIJIRxiv</title>
+<meta name="description" content="JIJIRxiv account and submission">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="assets/style.css?v=f420c9f14186">
+<link rel="stylesheet" href="assets/author.css?v=70c93f973630">
+</head>
+<body class="author-page">
+<header class="site-header">
+  <div class="wrap masthead">
+    <a class="brand" href="index.html"><img src="assets/logo-wide.png" alt="JIJIRxiv"></a>
+    <nav class="mastnav">
+      <a href="index.html">Preprints</a>
+      <a href="about.html">Identifiers</a>
+      <a href="fields.html">Fields</a>
+
+    </nav>
+  </div>
+</header>
+
+<div class="author-title"><h1>Submit a manuscript</h1></div>
+<main class="wrap account-page submit">
+  <p id="account-status" role="status">Loading…</p>
+  <section id="login-section" class="account-panel" hidden>
+    <h2>Sign in</h2>
+    <p>Continue with GitHub to register on your first visit or sign in. You can submit a manuscript, follow its review and discuss published work.</p>
+    <a class="btn btn-red" href="https://api.jijirxiv.bond/auth/github">Register / Sign in with GitHub</a>
+  </section>
+
+
+  <section id="upload-section" class="account-panel" hidden>
+
+    <form id="upload-form">
+      <div class="account-grid">
+        <div class="file-zone">
+          <h3>01 &nbsp; Select a manuscript</h3>
+          <label for="paper-pdf">One PDF (up to 50 MB), HTML or TeX file (up to 5 MB)
+            <input type="file" id="paper-pdf" accept=".pdf,.html,.htm,.tex" required>
+          </label>
+          <span id="extraction" role="status">Metadata is read on this device. Scanned PDFs may need manual entry.</span>
+        </div>
+        <h3>02 &nbsp; Check the details</h3>
+        <label for="paper-title">Title
+          <input id="paper-title" name="title" required>
+        </label>
+        <label for="paper-authors">Authors
+          <input id="paper-authors" name="authors" placeholder="semicolon separated" required>
+        </label>
+        <label for="paper-affiliations">Affiliations
+          <input id="paper-affiliations" name="affiliations" placeholder="semicolon separated">
+        </label>
+        <label for="paper-keywords">Keywords
+          <input id="paper-keywords" name="keywords" placeholder="comma separated">
+        </label>
+        <div class="account-row">
+          <label for="paper-field">Field
+            <select id="paper-field" name="field_code" required></select>
+          </label>
+          <label for="paper-type">Type
+            <select id="paper-type" name="type" required></select>
+          </label>
+        </div>
+        <label for="paper-abstract">Abstract
+          <textarea id="paper-abstract" name="abstract" rows="7" required></textarea>
+        </label>
+
+      </div>
+      <h3>03 &nbsp; Send for editorial review</h3>
+      <label><input type="checkbox" required> I have permission to publish this manuscript and confirm the details above. The original file will be public after approval.</label>
+      <div class="account-actions">
+        <button type="submit" class="btn btn-red" id="submit-button">Submit for review</button>
+        <span id="form-status" role="status" class="muted"></span>
+      </div>
+    </form>
+  </section>
+
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <a class="footer-brand" href="index.html"><img src="assets/logo-wide-white.png" alt="JIJIRxiv"></a>
+    <nav class="footer-nav">
+      <a href="about.html">Identifiers</a>
+      <a href="fields.html">Fields</a>
+      <a href="account.html">Account</a>
+    </nav>
+  </div>
+</footer>
+<script src="assets/author-nav.js?v=13685b702889"></script>
+<script src="assets/account.js?v=320b8fe5b734"></script>
+</body>
+</html>

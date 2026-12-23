@@ -774,3 +774,26 @@ html:lang(ja) .prose h2 {
   .account-user .btn { margin-left: 0; }
   .account-item { flex-direction: column; gap: 6px; }
 }
+
+/* Author workspace and public discussion */
+.account-page, #discussion {font:16px/1.6 "Segoe UI",Arial,"Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+.account-page h1,.account-page h2,#discussion h2 {font-family:var(--font)}
+.account-page h1 {font-size:clamp(32px,5vw,48px)}
+.account-page h2,#discussion h2 {font-size:26px}
+.account-panel {border:1px solid #ddd;border-top:3px solid #181818;padding:clamp(16px,3vw,32px)}
+.account-grid {grid-template-columns:minmax(0,1fr);gap:20px}
+.account-grid label {font-size:15px;text-transform:none;letter-spacing:normal}
+.account-page :is(input,select,textarea),#discussion textarea {font:inherit;min-width:0;border:1px solid #969696}
+.account-grid :is(label,div) {min-width:0}
+.account-row {grid-template-columns:repeat(2,minmax(0,1fr))}
+.account-page h3 {font-size:18px;margin:18px 0 6px;border-top:1px solid #ddd;padding-top:18px}
+.file-zone {padding:20px;background:#f6f6f6;border-left:4px solid var(--red)}
+.file-zone h3 {border:0;margin:0 0 12px;padding:0}
+.file-zone input {margin:10px 0}
+#extraction,.account-item .muted {font-size:14px;color:#555}
+#discussion {margin:40px 0;border-top:2px solid;padding-top:4px;max-width:800px}
+#discussion article {border-bottom:1px solid #ddd;margin-bottom:20px}
+#discussion p {white-space:pre-wrap}
+#discussion textarea {display:block;width:100%;padding:12px;margin:10px 0}
+.paper-h1,.paper-grid,.paper-authors,.paper-affiliations {overflow-wrap:anywhere}
+@media(max-width:650px){.account-row,.paper-grid{grid-template-columns:minmax(0,1fr)}.file-zone{padding:12px}.account-user .btn{margin:0}}
