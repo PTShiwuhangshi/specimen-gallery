@@ -1,0 +1,50 @@
+{
+  "id": "jiji01032",
+  "title": "Channel structure of aromaticity from loop holonomy of the density matrix",
+  "authors": [
+    "YuyukoHow"
+  ],
+  "affiliations": [
+    "Jiji Empire"
+  ],
+  "abstract": "Whether a ring closes at all and how strongly it closes are two different questions, and a single scalar criterion answers only the first of them implicitly. The loop holonomy of the one-particle density matrix taken along a ring, in the Löwdin-orthonormal site basis, is a product whose argument and modulus answer the two questions separately. Resolving the sites by reflection parity with respect to the ring plane splits the loop into a 𝜋 and a 𝜎 channel, each evaluated by the same construction, so that the sign of the holonomy states whether a channel closes, the per-bond links state how the closure is distributed over the ring, and the difference density states where an excitation moves it. The construction contains no external field, no probe point and no threshold. It is applied to the 𝜋 / 𝜎 separation in P − 5 and Hg 4+ 3 , to the in-plane 𝜎 -Möbius array of (H 2 SnAu) − 3 , to the Kekulé coordinate of benzene, to the triplet-state reversal of Baird’s rule and to donor–acceptor charge-transfer excitations. In each case the channel decomposition separates statements that a single scalar merges.",
+  "keywords": [
+    "aromaticity",
+    "loop holonomy",
+    "density matrix",
+    "channel resolution",
+    "𝜎 -Möbius",
+    "excited-state aromaticity"
+  ],
+  "field_code": "01",
+  "type": "研究论文",
+  "date": "2026-12-23",
+  "version": "v1",
+  "submission_id": "1d93c7d5-5758-49bc-9bc9-2c117b44137e",
+  "disclosure": {
+    "language": "en",
+    "license": "CC BY-SA 4.0",
+    "contact": 0,
+    "funding": false,
+    "conflicts": false,
+    "ethics": false,
+    "prior": false,
+    "ai": false,
+    "data": "no",
+    "people": [
+      {
+        "name": "YuyukoHow",
+        "affiliation": "Jiji Empire",
+        "orcid": "0009-0001-4254-5418",
+        "role": "test"
+      }
+    ]
+  },
+  "online": true,
+  "format": "pdf",
+  "field_name": "理论化学",
+  "seq": 3,
+  "reviewer": "",
+  "notes": "",
+  "pdf": "jiji01032.pdf"
+}
