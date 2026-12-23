@@ -18,7 +18,7 @@
   notice.textContent=''
   if(!user){
     if(offline || params.has('error'))notice.textContent=t.error
-    $('#login').hidden=false
+    $('#login-section').hidden=false
     $('#login').onclick=()=>storage('author-return',location.pathname+location.hash)
     return
   }
