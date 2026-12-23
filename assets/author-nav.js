@@ -1,11 +1,19 @@
 (() => {
   const root = new URL('../', document.currentScript.src)
+  window.labels=JSON.parse(document.querySelector('#ui-labels').textContent)
   const lang = document.documentElement.lang
+  if(lang!=='en')root.pathname+=lang+'/'
   const [submit,docs,account,out] = ({
     zh:['投稿','我的文档','我的账户','退出登录'], ja:['投稿','マイ文書','アカウント','ログアウト'],
     fr:['Déposer','Mes documents','Mon compte','Déconnexion'], de:['Einreichen','Meine Dokumente','Mein Konto','Abmelden'],
     ru:['Подать','Мои документы','Мой профиль','Выйти']
   })[lang] || ['Submit','My documents','My account','Sign out']
+  for(const a of document.querySelectorAll('.lang-switch a')){
+    const url=new URL(a.href)
+    url.search=location.search
+    url.hash=location.hash
+    a.href=url.href
+  }
   const nav = document.querySelector('.masthead')
   const actions=document.createElement('div')
   actions.className='author-actions'
@@ -30,7 +38,7 @@
       const r=await fetch(api+'logout',{method:'POST',credentials:'include'})
       if(!r.ok)throw Error()
       location.replace(new URL('account.html',root))
-    }catch{logout.disabled=false;logout.textContent='Retry sign out'}
+    }catch{logout.disabled=false;logout.textContent=window.labels.error}
   }
   window.authorSession=fetch(api+'me',{credentials:'include',cache:'no-store'}).then(async r=>{
     if(r.status===401)return {}

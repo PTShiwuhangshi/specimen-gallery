@@ -96,3 +96,68 @@ body .site-header .mastnav a,.author-actions {font:600 15px/1.5 var(--sans);text
 }
 @media(max-width:380px){body .site-header .brand img {width:95px}.author-actions {gap:7px}}
 @media print {.author-actions{display:none}}
+
+/* Shared masthead and submission workflow */
+body.author-page {border-top:0}
+body .site-header .masthead {flex-direction:row}
+.author-page [hidden],.public-page [hidden] {display:none!important}
+.author-page .topbar,.public-page .topbar {font-family:var(--sans)}
+.author-page .footer-inner,.public-page .footer-inner {font-family:var(--sans)}
+.author-page #notice:empty {display:none}
+.author-page .btn {cursor:pointer;white-space:normal}
+.author-page .submit .btn {font-size:15px}
+.author-page .submit .btn:disabled {opacity:.5;cursor:wait}
+.author-page .submit .btn:not(.btn-red) {border:1px solid #ccc}
+.author-page .progress {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;padding:0;list-style:none;counter-reset:steps;margin:0 0 32px}
+.progress li {border-bottom:3px solid #ddd;padding:12px 5px;counter-increment:steps;font:600 15px/1.5 var(--sans);color:#565656;overflow-wrap:anywhere}
+.progress li:before {content:counter(steps);display:inline-grid;place-items:center;width:26px;height:26px;background:#eee;color:#333;border-radius:50%;margin-right:7px}
+.progress li[aria-current=step] {border-color:var(--red);color:#111}
+.progress li[aria-current=step]:before {background:var(--red);color:white}
+.stage h2 {font:700 26px/1.25 var(--sans);margin:0;outline:0}
+.stage p {margin:0;color:#555}
+.stage .file-zone p {margin-top:12px}
+.stage .file-zone {border:1px dashed #aaa}
+.stage input[type=file] {font:inherit}
+.stage .file-zone input[type=file]::file-selector-button {font:inherit}
+.stage fieldset {min-width:0;margin:0 0 15px;border:1px solid var(--edge);border-radius:9px;padding:18px;display:grid;gap:16px}
+.stage legend {font-weight:600;padding:0 8px}
+.stage :is(input,select,textarea) {font:400 16px/1.5 var(--sans)}
+.stage select {width:100%}
+.stage .question {display:grid;gap:10px}
+.stage #add,.stage #terms {justify-self:start}
+.stage .person-actions,.draft-bar,.flow-actions {display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.stage .person-actions {justify-content:space-between}
+.stage .person-actions button {border:0;background:none;font:inherit;color:var(--red-dark);cursor:pointer}
+.account-grid .agree,.stage .person-actions label {font-size:16px;font-weight:400}
+.stage label input:is([type=radio],[type=checkbox]) {display:inline-block;width:18px;height:18px;accent-color:var(--red);vertical-align:middle;margin:0 6px 0 0}
+.flow-actions {padding-top:22px;border-top:1px solid var(--edge);margin:28px 0 10px}
+.flow-actions #next,.flow-actions #send {margin-left:auto}
+.flow-actions #next {background:#171717;color:white}
+.flow-actions #save {border:0;background:none;color:var(--red-dark)}
+.draft-bar {justify-content:flex-end}
+#summary dl {margin:0;display:grid;grid-template-columns:minmax(120px,30%) minmax(0,1fr)}
+#summary :is(dt,dd) {margin:0;padding:12px;border-bottom:1px solid var(--edge);white-space:pre-wrap}
+#summary dt {font-weight:600;background:#f6f6f6}
+@media(max-width:700px){
+ .author-page .progress li {font-size:0;padding:8px;text-align:center}
+ .progress li:before {font-size:15px;margin:0}
+ #summary dl {display:block}
+ .flow-actions #save {order:3;width:100%}
+ .author-page .file-zone {padding:12px}
+ .doc-tools select {max-width:100%}
+}
+@media(max-width:440px){
+ body .site-header .masthead {gap:8px}
+ body .site-header .brand img {width:90px}
+ .author-actions {gap:6px}
+ .author-actions .new-paper {font-size:14px;padding-inline:7px}
+ .author-actions .new-paper span {display:none}
+ body .site-header .mastnav {gap:6px 14px}
+}
+.submit .file-zone .file-choice {position:relative;display:inline-block;background:#191919;color:white;border-radius:7px;padding:12px 20px;overflow:hidden;vertical-align:middle;cursor:pointer}
+.submit .file-zone .file-choice input {position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;padding:0;cursor:pointer}
+.file-choice:focus-within {outline:3px solid var(--red);outline-offset:3px}
+#filename {margin-inline-start:10px}
+body.author-page .mastnav,body.public-page .mastnav {font-family:var(--sans)}
+body .masthead .mastnav a {line-height:1.5}
+#workspace .stage :focus-visible {outline-color:var(--red)}

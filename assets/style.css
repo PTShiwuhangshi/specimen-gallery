@@ -548,19 +548,19 @@ html:lang(ja) .prose h2 {
 
 /* Registry home */
 @media screen {
-  body:has(.registry) {
+  body:is(.author-page,.public-page) {
     --ui: "Segoe UI", Arial, "Microsoft YaHei", "Yu Gothic", sans-serif;
   }
-  body:has(.registry) :is(.lang-switch, .mastnav a, .footer-nav a) {
+  body:is(.author-page,.public-page) :is(.lang-switch, .mastnav a, .footer-nav a) {
     font: 600 14px/1.5 var(--ui);
     letter-spacing: .025em;
     text-transform: none;
   }
-  body:has(.registry) .lang-switch a { opacity: 1; }
-  body:has(.registry) .brand img { width: min(245px, 58vw); }
-  body:has(.registry) .masthead { padding-block: 15px; }
-  body:has(.registry) .site-footer { margin-top: 36px; }
-  body:has(.registry) .footer-inner { padding-block: 24px; gap: 18px; }
+  body:is(.author-page,.public-page) .lang-switch a { opacity: 1; }
+  body:is(.author-page,.public-page) .brand img { width: min(245px, 58vw); }
+  body:is(.author-page,.public-page) .masthead { padding-block: 15px; }
+  body:is(.author-page,.public-page) .site-footer { margin-top: 36px; }
+  body:is(.author-page,.public-page) .footer-inner { padding-block: 24px; gap: 18px; }
   .hero {
     grid-template-columns: minmax(0, 1fr) auto;
     gap: 12px;
@@ -608,10 +608,10 @@ html:lang(ja) .prose h2 {
   .paper-meta .tag { font-size: 13px; }
 }
 @media screen and (max-width: 600px) {
-  body:has(.registry) .topbar-name { display: none; }
-  body:has(.registry) .lang-switch { justify-content: center; width: 100%; gap: 6px 12px; }
-  body:has(.registry) :is(.masthead, .footer-inner) { flex-direction: column; gap: 10px; }
-  body:has(.registry) :is(.mastnav, .footer-nav) { justify-content: center; }
+  body:is(.author-page,.public-page) .topbar-name { display: none; }
+  body:is(.author-page,.public-page) .lang-switch { justify-content: center; width: 100%; gap: 6px 12px; }
+  body:is(.author-page,.public-page) :is(.masthead, .footer-inner) { flex-direction: column; gap: 10px; }
+  body:is(.author-page,.public-page) :is(.mastnav, .footer-nav) { justify-content: center; }
   .filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .filter { min-height: 44px; padding: 8px; font-size: 14px; }
   .filter:first-child { grid-column: 1 / -1; }
